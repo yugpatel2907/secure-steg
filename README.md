@@ -31,6 +31,8 @@ secure-steg compare cover.png encoded.png --json
 secure-steg decode encoded.png recovered.txt --decrypt
 ```
 
+On Linux or macOS, run `cmp message.txt recovered.txt` to verify the round trip. Identical files produce no output and an exit status of 0.
+
 | Command | Result |
 | --- | --- |
 | `inspect` | Reports dimensions, channel mode, plaintext and encrypted capacity in bytes, and the size of a detected frame. Supports `--json`. |
