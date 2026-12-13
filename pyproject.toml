@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-steg"
+version = "0.2.0"
+description = "Embed files in PNG images and measure the pixel-level impact."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["Pillow>=10.1", "cryptography>=42", "numpy>=1.26"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+secure-steg = "stego.cli:main"
+
+[project.urls]
+Repository = "https://github.com/yugpatel2907/secure-steg"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["stego", "stego.*"]

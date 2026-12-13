@@ -1,6 +1,6 @@
 from PIL import Image
 
-from src.stego.core.engine import payload_size
+from ..core.engine import payload_size
 
 
 def detect(image: Image.Image) -> bool:

@@ -9,6 +9,7 @@ SALT_SIZE = 16
 NONCE_SIZE = 12
 TAG_SIZE = 16
 HEADER_SIZE = len(MAGIC) + SALT_SIZE + NONCE_SIZE
+ENVELOPE_OVERHEAD = HEADER_SIZE + TAG_SIZE
 
 
 def _derive_key(password: str, salt: bytes) -> bytes:
